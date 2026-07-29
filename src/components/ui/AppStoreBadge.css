@@ -1,0 +1,84 @@
+/* Wrapper matches Apple's badge proportions so the official SVG can drop
+   straight in without touching this file. */
+
+.asb {
+  display: inline-flex;
+  align-items: center;
+  height: 56px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.asb:hover {
+  transform: translateY(-2px);
+}
+
+.asb img {
+  height: 100%;
+  width: auto;
+}
+
+/* Stand-in styling — replaced entirely when the real SVG is inserted */
+.asb__ph {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  height: 100%;
+  padding: 0 22px;
+  color: #111;
+  background: #faf7f4;
+  border-radius: 12px;
+}
+
+.asb:hover .asb__ph {
+  box-shadow: 0 14px 34px rgba(235, 96, 53, 0.26);
+}
+
+.asb__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.asb__text small {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.asb__text strong {
+  font-family: var(--font-display);
+  font-stretch: 90%;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Compact — nav */
+.asb--compact {
+  height: 44px;
+}
+
+.asb__ph--compact {
+  gap: 8px;
+  padding: 0 16px;
+}
+
+.asb__ph--compact .asb__text small {
+  font-size: 8px;
+}
+
+.asb__ph--compact .asb__text strong {
+  font-size: 15px;
+}
+
+@media (max-width: 520px) {
+  .asb {
+    height: 50px;
+  }
+  .asb__ph {
+    padding: 0 18px;
+  }
+  .asb__text strong {
+    font-size: 17px;
+  }
+}

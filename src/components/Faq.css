@@ -1,0 +1,125 @@
+.faq {
+  background-color: var(--bone);
+}
+
+.faq__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  width: 100%;
+  align-items: start;
+}
+
+.faq__left {
+  position: sticky;
+  top: 120px;
+}
+
+.faq__heading {
+  text-align: left;
+}
+
+.faq__contact {
+  margin-top: 22px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--stone);
+}
+
+.faq__link {
+  color: var(--ember-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* List ------------------------------------------------------------- */
+
+.faq__list {
+  display: flex;
+  flex-direction: column;
+  padding-left: 48px;
+  border-left: 1px solid var(--line);
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 24px 0;
+  text-align: left;
+}
+
+.faq__q {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--ink-text);
+}
+
+.faq__arrow {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--ink-text);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.faq__item.is-open .faq__arrow {
+  transform: rotate(180deg);
+  color: var(--ink-deep);
+  background: var(--ember);
+  border-color: var(--ember);
+}
+
+.faq__body {
+  overflow: hidden;
+  transition: height 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq__inner {
+  padding-bottom: 24px;
+}
+
+.faq__a {
+  max-width: 60ch;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--stone);
+}
+
+@media (max-width: 991px) {
+  .faq__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .faq__left {
+    position: static;
+  }
+  .faq__list {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .faq__q {
+    font-size: 16px;
+  }
+  .faq__toggle {
+    gap: 16px;
+    padding: 20px 0;
+  }
+}

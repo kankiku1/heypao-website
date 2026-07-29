@@ -1,0 +1,110 @@
+.oneplace {
+  overflow: hidden;
+  background-color: var(--ink-deep);
+}
+
+.oneplace__contour {
+  -webkit-mask-image: radial-gradient(65% 60% at 50% 62%, #000, transparent 76%);
+  mask-image: radial-gradient(65% 60% at 50% 62%, #000, transparent 76%);
+}
+
+.oneplace__container {
+  padding-bottom: 0;
+}
+
+.oneplace__heading {
+  padding: 0 6%;
+}
+
+/* Stage ------------------------------------------------------------ */
+
+.oneplace__stage {
+  position: relative;
+  width: 100%;
+  max-width: 940px;
+  margin-top: 56px;
+  aspect-ratio: 940 / 660;
+}
+
+.oneplace__glow {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 120%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: var(--glow-warm);
+  pointer-events: none;
+}
+
+.oneplace__ring {
+  position: absolute;
+  left: 50%;
+  top: 66%;
+  width: 84%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 1px dashed rgba(250, 247, 244, 0.16);
+  border-radius: 50%;
+}
+
+.oneplace__ring--2 {
+  width: 60%;
+  border-style: solid;
+  border-color: rgba(250, 247, 244, 0.08);
+}
+
+.oneplace__chip {
+  position: absolute;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  max-width: 190px;
+  padding: 8px 14px;
+  font-family: var(--font-display);
+  font-stretch: 90%;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: var(--bone-text);
+  background: rgba(23, 22, 26, 0.82);
+  border: 1px solid var(--line-dark);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+
+.oneplace__device {
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  z-index: 4;
+  transform: translateX(-50%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 82%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 82%, transparent 100%);
+}
+
+@media (max-width: 900px) {
+  .oneplace__chip {
+    max-width: 132px;
+    padding: 6px 10px;
+    font-size: 9px;
+  }
+  .oneplace__device {
+    transform: translateX(-50%) scale(0.82);
+    transform-origin: top center;
+  }
+}
+
+@media (max-width: 620px) {
+  .oneplace__stage {
+    aspect-ratio: 1 / 1.15;
+  }
+  .oneplace__chip {
+    max-width: 104px;
+    font-size: 8px;
+    letter-spacing: 0.03em;
+  }
+  .oneplace__device {
+    transform: translateX(-50%) scale(0.66);
+  }
+}

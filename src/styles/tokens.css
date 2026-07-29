@@ -1,0 +1,56 @@
+/* ------------------------------------------------------------------
+   HeyPao design tokens
+   Sleek app-marketing form, warm near-black surfaces, one orange.
+   ------------------------------------------------------------------ */
+
+:root {
+  /* Surfaces ------------------------------------------------------- */
+  --bone: #faf7f4; /* warm off-white, light sections */
+  --bone-deep: #f2ece6; /* recessed light surface */
+  --ink: #17161a; /* primary dark surface */
+  --ink-deep: #111111; /* deepest dark, hero + full-bleed */
+  --ink-soft: #1e1c21; /* raised dark surface, cards */
+
+  /* Type ----------------------------------------------------------- */
+  --ink-text: #17161a;
+  --stone: #6b6560; /* secondary text on light */
+  --stone-soft: #9a938c; /* tertiary on light */
+  --bone-text: #faf7f4; /* primary text on dark */
+  --bone-dim: rgba(250, 247, 244, 0.7); /* secondary on dark */
+  --bone-faint: rgba(250, 247, 244, 0.44);
+
+  /* Brand ---------------------------------------------------------- */
+  --ember: #eb6035;
+  --ember-hot: #ff7a4d;
+  --ember-deep: #c1441c;
+
+  /* #EB6035 on --bone is ~3:1 — display type and graphics only.
+     Small text on light surfaces must use --ember-text (~5.4:1). */
+  --ember-text: #b0421a;
+
+  /* Warm ambient glow behind devices — low sun, never blue */
+  --glow-warm: radial-gradient(
+    closest-side,
+    rgba(235, 96, 53, 0.42) 0%,
+    rgba(235, 96, 53, 0.2) 42%,
+    rgba(235, 96, 53, 0.06) 68%,
+    transparent 100%
+  );
+
+  /* Lines ---------------------------------------------------------- */
+  --line: rgba(23, 22, 26, 0.13);
+  --line-strong: rgba(23, 22, 26, 0.26);
+  --line-dark: rgba(250, 247, 244, 0.14);
+  --line-dark-strong: rgba(250, 247, 244, 0.3);
+
+  /* Fonts ---------------------------------------------------------- */
+  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Layout — mirrors the reference rhythm -------------------------- */
+  --container: 1280px;
+  --nav-height: 80px;
+  --gutter: 5%;
+  --section-pad: 6rem;
+}

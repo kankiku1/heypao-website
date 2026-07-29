@@ -1,0 +1,49 @@
+.finalcta {
+  overflow: hidden;
+  background-color: var(--ink-deep);
+}
+
+.finalcta__contour {
+  -webkit-mask-image: radial-gradient(60% 60% at 50% 40%, #000, transparent 74%);
+  mask-image: radial-gradient(60% 60% at 50% 40%, #000, transparent 74%);
+}
+
+.finalcta__glow {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  z-index: 1;
+  width: min(1100px, 140vw);
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  background: var(--glow-warm);
+  pointer-events: none;
+}
+
+.finalcta__container {
+  padding-bottom: 0;
+  text-align: center;
+}
+
+.finalcta__sub {
+  margin-top: 22px;
+  color: var(--bone-dim);
+}
+
+.finalcta__cta {
+  margin-top: 36px;
+}
+
+/* Device bleeds off the bottom, matching the hero */
+.finalcta__device {
+  margin-top: clamp(52px, 6vw, 84px);
+  margin-bottom: -14%;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 97%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 97%);
+}
+
+@media (max-width: 767px) {
+  .finalcta__device {
+    margin-bottom: -18%;
+  }
+}

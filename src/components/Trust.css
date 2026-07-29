@@ -1,0 +1,78 @@
+.trust {
+  background-color: var(--bone);
+}
+
+.trust__heading {
+  padding: 0 6%;
+}
+
+.trust__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  margin-top: 56px;
+}
+
+.tcell {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.ticon {
+  display: block;
+  width: 52px;
+  height: 52px;
+}
+
+.ticon svg {
+  width: 52px;
+  height: 52px;
+}
+
+.ticon__bg {
+  fill: var(--bone-deep);
+}
+
+.ticon__ln {
+  fill: none;
+  stroke: var(--ember-text);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ticon__fill {
+  fill: var(--ember-text);
+}
+
+.tcell__text {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--ink-text);
+}
+
+@media (max-width: 991px) {
+  .trust__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .trust__grid {
+    grid-template-columns: 1fr;
+  }
+  .tcell {
+    padding: 22px 20px;
+  }
+  .tcell__text {
+    font-size: 16px;
+  }
+}
